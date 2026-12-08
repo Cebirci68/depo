@@ -71,8 +71,8 @@ Araç multimedya ekranları ve mobil cihazlar için tasarlanmış yerel müzik �
 ## 📺 Android TV Uygulamaları
 
 ### 📡 Cebirci TV (`CebirciTV.apk`)
-Android TV için uzaktan kumanda (D-Pad) odaklı Uydu (Tuner) ve IPTV canlı TV uygulaması.
-- **🛰️ Çoklu Yayın Kaynağı:** Homatics Type-C Tuner & TKGS uydu tarama desteği; ayrıca tuner olmayan cihazlarda Ücretsiz Türkçe IPTV, M3U URL, yerel M3U dosyası ve Xtream Codes desteği.
+Android TV için uzaktan kumanda (D-Pad) odaklı , Homatics Type-C DVB-S2 Tuner ve IPTV canlı TV uygulaması.( Live TV alternatifi)
+- **🛰️ Çoklu Yayın Kaynağı:** Homatics Type-C Tuner & TKGS uydu tarama desteği; ayrıca tuner olmayan cihazlarda Ücretsiz Türkçe legal IPTV, M3U URL, yerel M3U dosyası ve Xtream Codes desteği.
 - **📅 EPG & Kanal Yönetimi:** Program rehberi (EPG), program hatırlatıcıları/zamanlayıcılar, kanal düzenleyici (taşıma, yeniden adlandırma, gizleme, kilitleme, silme) ve favoriler/radyo filtreleri.
 - **🎬 Oynatma & Kişiselleştirme:** Ses dili/altyazı seçimi, görüntü oranı ayarları, ebeveyn kilidi, 5 dil desteği (TR, EN, DE, AZ, RU), çoklu tema, Watch Next entegrasyonu ve yedekleme.
 
