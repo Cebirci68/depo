@@ -1,8 +1,3 @@
-Ran find README files in workspace
-
-Uygulamaları **hedef cihaz kategorilerine göre** (📱 Telefon & Tablet, 🚗 Araç Multimedya, 📺 Android TV) ayırıp, ikonlar ve GitHub uyumlu uyarı kutularıyla düzenlenmiş `README.md` metni aşağıdadır:
-
-```markdown
 # 📦 Cebirci APK Koleksiyonu
 
 Android telefonlar, araç multimedya sistemleri ve Android TV cihazlar için geliştirilmiş kişisel uygulamalar koleksiyonu.  
@@ -97,4 +92,3 @@ Android TV cihazlar için sade, reklamsız ve tamamen uzaktan kumanda (D-Pad) uy
 1. **[⬇️ Releases](https://github.com/Cebirci68/depo/releases)** sayfasından cihazınıza uygun `.apk` dosyasını indirin.
 2. Android cihazınızda **"Bilinmeyen kaynaklardan uygulama yükleme"** iznini onaylayarak kurulumu tamamlayın.
 3. 🔄 Uygulamaların çoğunda dahili güncelleme kontrolü bulunur; yeni sürümler yayınlandığında uygulama içinden kolayca güncellenebilir.
-```
