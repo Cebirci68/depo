@@ -24,7 +24,7 @@ Modern, hızlı ve yüksek düzeyde özelleştirilebilir Android ana ekran başl
 - **Widget & Kişiselleştirme:** Dahili saat, hava durumu (ikon paketli) ve pil widget'ları, standart Android widget desteği, duvar kağıdı stüdyosu ve okunmamış bildirim rozetleri.
 - **Standart vs Pro Farkı:**
   - **`Cebirci_Launcher.apk` (Standart):** Google Play Protect uyumluluğu için Erişilebilirlik Servisi ve bildirim okuyucu içermez.
-  - **`Cebirci_Launcher_Pro.apk` (Pro):** Ek olarak Erişilebilirlik Servisi ile tek dokunuşla ekran kilitleme, bildirim/hızlı ayarlar paneli açma, son uygulamalar, güç menüsü, ekran görüntüsü alma ve ana ekran bildirim okuyucu katmanı sunar.
+  - **`Cebirci_Launcher_Pro.apk` (Pro):** Ek olarak Erişilebilirlik Servisi ile tek dokunuşla ekran kilitleme, bildirim/hızlı ayarlar paneli açma, son uygulamalar, güç menüsü, ekran görüntüsü alma ve ana ekran bildirim okuyucu katmanı sunar. Ek izinler istediği için play store dışı uygulamalar google protect tarafından riskli bulunur. Erişilebilirlik ihtiyacınız yoksa pro versiyon yerine standart versiyon kullanın.
 - **Güncelleme:** Dahili GitHub sürüm kontrolü.
 
 ### 2. Cebirci Car Launcher (`CebirciCarLauncher.apk`)
