@@ -7,15 +7,15 @@ Tüm güncel APK dosyalarına **[⬇️ Releases](https://github.com/Cebirci68/d
 
 ## 📋 Uygulama Özeti
 
-| Kategori | Uygulama | Dosya Adı | Hedef Cihaz | Min. Android |
-| :--- | :--- | :--- | :--- | :---: |
-| 📱 Telefon & Tablet | **🚀 Cebirci Launcher** | `Cebirci_Launcher.apk` | Telefon / Tablet | 8.0+ |
-| 📱 Telefon & Tablet | **⚡ Cebirci Launcher Pro** | `Cebirci_Launcher_Pro.apk` | Telefon / Tablet | 8.0+ |
-| 📱 Telefon & Tablet | **📚 Cebirci Ders Programı** | `Cebirci_Ders_Programi.apk` | Telefon / Tablet | 6.0+ |
-| 🚗 Araç Multimedya | **🧭 Cebirci Car Launcher** | `CebirciCarLauncher.apk` | Araç Multimedya | 7.0+ |
-| 🚗 Araç Multimedya | **🎵 Cebirci Music** | `Cebirci_Music.apk` | Araç / Telefon | 7.0+ |
-| 📺 Android TV | **📡 Cebirci TV** | `CebirciTV.apk` | Android TV | 10+ |
-| 📺 Android TV | **🖥️ Cebirci TV Launcher** | `Cebirci_Tv_Launcher.apk` | Android TV | 6.0+ |
+| Kategori | Uygulama | Sürüm | İndir | Hedef Cihaz | Min. Android |
+| :--- | :--- | :---: | :--- | :--- | :---: |
+| 📱 Telefon & Tablet | **🚀 Cebirci Launcher** | ![Sürüm](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2FCebirci68%2Fdepo%2Freleases%2Fdownload%2FCebirciAPK%2Fversions.json&query=%24.Cebirci_Launcher.versionName&label=v&color=2ea44f&style=flat-square) | [`Cebirci_Launcher.apk`](https://github.com/Cebirci68/depo/releases/download/CebirciAPK/Cebirci_Launcher.apk) | Telefon / Tablet | 8.0+ |
+| 📱 Telefon & Tablet | **⚡ Cebirci Launcher Pro** | ![Sürüm](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2FCebirci68%2Fdepo%2Freleases%2Fdownload%2FCebirciAPK%2Fversions.json&query=%24.Cebirci_Launcher_Pro.versionName&label=v&color=2ea44f&style=flat-square) | [`Cebirci_Launcher_Pro.apk`](https://github.com/Cebirci68/depo/releases/download/CebirciAPK/Cebirci_Launcher_Pro.apk) | Telefon / Tablet | 8.0+ |
+| 📱 Telefon & Tablet | **📚 Cebirci Ders Programı** | ![Sürüm](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2FCebirci68%2Fdepo%2Freleases%2Fdownload%2FCebirciAPK%2Fversions.json&query=%24.Cebirci_Ders_Programi.versionName&label=v&color=2ea44f&style=flat-square) | [`Cebirci_Ders_Programi.apk`](https://github.com/Cebirci68/depo/releases/download/CebirciAPK/Cebirci_Ders_Programi.apk) | Telefon / Tablet | 6.0+ |
+| 🚗 Araç Multimedya | **🧭 Cebirci Car Launcher** | ![Sürüm](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2FCebirci68%2Fdepo%2Freleases%2Fdownload%2FCebirciAPK%2Fversions.json&query=%24.CebirciCarLauncher.versionName&label=v&color=0969da&style=flat-square) | [`CebirciCarLauncher.apk`](https://github.com/Cebirci68/depo/releases/download/CebirciAPK/CebirciCarLauncher.apk) | Araç Multimedya | 7.0+ |
+| 🚗 Araç Multimedya | **🎵 Cebirci Music** | ![Sürüm](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2FCebirci68%2Fdepo%2Freleases%2Fdownload%2FCebirciAPK%2Fversions.json&query=%24.Cebirci_Music.versionName&label=v&color=0969da&style=flat-square) | [`Cebirci_Music.apk`](https://github.com/Cebirci68/depo/releases/download/CebirciAPK/Cebirci_Music.apk) | Araç / Telefon | 7.0+ |
+| 📺 Android TV | **📡 Cebirci TV** | ![Sürüm](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2FCebirci68%2Fdepo%2Freleases%2Fdownload%2FCebirciAPK%2Fversions.json&query=%24.CebirciTV.versionName&label=v&color=8250df&style=flat-square) | [`CebirciTV.apk`](https://github.com/Cebirci68/depo/releases/download/CebirciAPK/CebirciTV.apk) | Android TV | 10+ |
+| 📺 Android TV | **🖥️ Cebirci TV Launcher** | ![Sürüm](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2FCebirci68%2Fdepo%2Freleases%2Fdownload%2FCebirciAPK%2Fversions.json&query=%24.Cebirci_Tv_Launcher.versionName&label=v&color=8250df&style=flat-square) | [`Cebirci_Tv_Launcher.apk`](https://github.com/Cebirci68/depo/releases/download/CebirciAPK/Cebirci_Tv_Launcher.apk) | Android TV | 6.0+ |
 
 ---
 
@@ -89,6 +89,6 @@ Android TV cihazlar için sade, reklamsız ve tamamen uzaktan kumanda (D-Pad) uy
 
 ## ⚙️ Kurulum
 
-1. **[⬇️ Releases](https://github.com/Cebirci68/depo/releases)** sayfasından cihazınıza uygun `.apk` dosyasını indirin.
+1. Yukarıdaki tablodan veya **[⬇️ Releases](https://github.com/Cebirci68/depo/releases)** sayfasından cihazınıza uygun `.apk` dosyasını indirin.
 2. Android cihazınızda **"Bilinmeyen kaynaklardan uygulama yükleme"** iznini onaylayarak kurulumu tamamlayın.
 3. 🔄 Uygulamaların çoğunda dahili güncelleme kontrolü bulunur; yeni sürümler yayınlandığında uygulama içinden kolayca güncellenebilir.
