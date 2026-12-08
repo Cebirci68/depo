@@ -1,7 +1,6 @@
 # 📦 Cebirci APK Koleksiyonu
 
-Android telefonlar, araç multimedya sistemleri ve Android TV cihazlar için geliştirilmiş kişisel uygulamalar koleksiyonu.  
-Tüm güncel APK dosyalarına **[⬇️ Releases](https://github.com/Cebirci68/depo/releases)** sayfasından ulaşabilirsiniz.
+Android telefonlar, araç multimedya sistemleri ve Android TV cihazlar için geliştirilmiş kişisel uygulamalar koleksiyonu. Dilediğiniz uygulamayı aşağıdaki tablodan indirebilirsiniz veya Tüm güncel APK dosyalarına **[⬇️ Releases](https://github.com/Cebirci68/depo/releases)** sayfasından ulaşabilirsiniz.
 
 ---
 
